@@ -1,0 +1,36 @@
+{
+  "name": "Save with Nabfox",
+  "version": "1.0",
+  "platforms": ["iOS 15+", "iPadOS 15+", "macOS 12+"],
+  "icloud_url": "https://www.icloud.com/shortcuts/364ce3eda87e436495fb53e19b7d7d31",
+  "routinehub_url": "https://routinehub.co/shortcut/27272/",
+  "guide_url": "https://nabfox.com/en/guide/iphone/",
+  "handoff_endpoint": "https://nabfox.com/share/",
+  "actions": [
+    {
+      "step": 1,
+      "action": "Receive Input from Share Sheet",
+      "types": ["URLs", "Text", "Safari web pages", "Articles"],
+      "if_no_input": "Get Clipboard"
+    },
+    {
+      "step": 2,
+      "action": "Get URLs from Input"
+    },
+    {
+      "step": 3,
+      "action": "Get Item from List",
+      "item": "First Item"
+    },
+    {
+      "step": 4,
+      "action": "URL Encode",
+      "mode": "Encode"
+    },
+    {
+      "step": 5,
+      "action": "Open URLs",
+      "url_template": "https://nabfox.com/share/?url={encoded_url}&source=ios_shortcut"
+    }
+  ]
+}
