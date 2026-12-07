@@ -5,6 +5,7 @@ A minimal, auditable **5-action Apple Shortcut** for iPhone, iPad, and Mac that 
 - **Install from iCloud:** [Get "Save with Nabfox" on iCloud](https://www.icloud.com/shortcuts/364ce3eda87e436495fb53e19b7d7d31)
 - **RoutineHub Listing:** [Social Video & X GIF Downloader (Nabfox)](https://routinehub.co/shortcut/27272/)
 - **iPhone Saving Guide:** [nabfox.com/en/guide/iphone](https://nabfox.com/en/guide/iphone/)
+- **Engineering Write-up:** [5 actions instead of 150: an auditable iOS Share Sheet handoff (DEV)](https://dev.to/fgcui/5-actions-instead-of-150-an-auditable-ios-share-sheet-handoff-and-turning-xs-silent-mp4s-back-2li)
 
 ![5-Action Share Sheet Handoff Flow](./diagram.svg)
 
